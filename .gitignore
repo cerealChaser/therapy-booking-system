@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# Expo
+.expo/
+**/.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# environment
+.env
+.env*.local
+
+# macOS
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+
+# build artifacts
+coverage/
+
+# local tooling
+.claude/
+.agents/
+supabase/.temp/
